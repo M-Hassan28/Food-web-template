@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Project</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="pagecontent">
+   <nav>
+    <div class="navbar" style="background-color: rgb(62, 82, 62); padding-left: 50px; padding-right: 50px; padding-bottom: 100px; padding-top: 5px;">
+        <img class="logo" src="./images/hhh.png" alt="">
+        <button id="cartopen" class="btn text-light"><i class="fa-solid fa-cart-shopping fs-3"></i></button>
+    </div>
+   </nav>
+   <div class="carousel slide" id="slider" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="./images/slide1.webp" alt="slide" class="w-100" style="height: 350px;">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/slide2.webp" alt="slide" class="w-100" style="height: 350px;">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/slide3.webp" alt="slide" class="w-100" style="height: 350px;">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/slide4.webp" alt="slide" class="w-100" style="height: 350px;">
+        </div>
+    </div>
+    <button type="button" class="carousel-control-prev" data-bs-target="#slider" data-bs-slide="prev">
+        <i class="fa-solid fa-angle-left fs-2 border rounded-3 bg-dark" style="padding: 20px 40px 20px 25px;"></i>
+    </button>
+    <button type="button" class="carousel-control-next" data-bs-target="#slider" data-bs-slide="next">
+        <i class="fa-solid fa-angle-right fs-2 border rounded-3 bg-dark" style="padding: 20px 40px 20px 25px;"></i>
+    </button>
+   </div>
+   <header class="sticky-top w-100 ps-5 pe-5">
+  <button class="btn text-white d-md-none my-2 ms-auto d-block" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#mobileNav">
+  <i class="fa-solid fa-bars fs-3"></i>
+</button>
+
+  <ul class="navbar-nav collapse d-md-flex" id="mobileNav">
+    <li class="nav-items d-flex justify-content-between flex-wrap">
+      <a href="#kids" id="icons" class="nav-link text-white text-center">
+        <i class="fa-solid fa-cookie-bite fs-2"></i><br>
+        <b>KIDS</b>
+      </a>
+      <a href="#unhealthy" id="icons" class="nav-link text-white text-center">
+        <i class="fa-solid fa-burger fs-2"></i><br>
+        <b>UNHEALTHY</b>
+      </a>
+      <a href="#healthy" id="icons" class="nav-link text-white text-center">
+        <i class="fa-solid fa-apple-whole fs-2"></i><br>
+        <b>HEALTHY</b>
+      </a>
+      <a href="#smoothies" id="icons" class="nav-link text-white text-center">
+        <i class="fa-solid fa-glass-water fs-2"></i><br>
+        <b>SMOOTHIES</b>
+      </a>
+    </li>
+  </ul>
+</header>
+    <button id="topbtn" class="btn fs-1"><i class="fa-solid fa-circle-arrow-up"></i></button>
+   <section>
+    <br>
+    <div class="container">
+        <div class="row justify-content-center">
+         <div class="col-10">
+            <input type="text" id="inp" class="form-control" placeholder="Search your favourite snack here..."> 
+         </div>
+        </div>
+    </div>
+    <br>
+    <hr>
+    <div class="container">
+        <div class="row">
+            <img src="./images/snacks for kids.webp" alt="" id="kids" class="section-img rounded-5 w-100 mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid1.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Peanut Butter Granola Bars</h3>
+                        <p class="snack-text">Rolled oats(for crunch), Peanut butter(creamy or crunchy), Honey(natural sweetness), Dry fruits(raisins or cranberries).</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid2.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Gluten-Free Banana Muffins</h3>
+                        <p class="snack-text">cups gluten-free all-purpose flour, tsp baking powder, tsp salt, ripe bananas (mashed), cup sugar or honey.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid3.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Sweet Potato Breakfast Casserole</h3>
+                        <p class="snack-text">Sweet potatoes, eggs, milk, cooking oil or buttur, black pepper, salt, cheese, garlic, chicken sausages, capsicum.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid4.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Gluten-Free Peppermint Cookies</h3>
+                        <p class="snack-text">Rolled oats(for crunch), Peanut butter(creamy or crunchy), Honey(natural sweetness), Dry fruits(raisins or cranberries).</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid5.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Gluten-Free Sugar Cookies</h3>
+                        <p class="snack-text">Rolled oats(for crunch), Peanut butter(creamy or crunchy), Honey(natural sweetness), Dry fruits(raisins or cranberries).</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/kid6.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Ana's Gluten-Free Chrismas Cookies</h3>
+                        <p class="snack-text">Rolled oats(for crunch), Peanut butter(creamy or crunchy), Honey(natural sweetness), Dry fruits(raisins or cranberries).</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <img src="./images/unhealthy snacks.png" alt="" id="unhealthy" class="section-img rounded-5 w-100 mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy1.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Doritos Nacho Cheese Flavored</h3>
+                        <p class="snack-text">Nutrition (Per 12 chips): Calories 150, Fat 8 g (Saturated Fat: 1 g), Sodium 210 mg, Carbs 18 g (Fiber: 1 g, Sugar: 2 g), Protein 1 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy2.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Kellogg’s Rice Krispies Treats Cookies</h3>
+                        <p class="snack-text">Nutrition (Per 1 bar): Calories 410, Fat 16 g (Saturated Fat: 10 g), Sodium 240 mg, Carbs 65 g (Fiber: 0 g, Sugar: 41 g), Protein 2 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy3.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Ruffles Queso Cheese Flavored Potato Chips</h3>
+                        <p class="snack-text">Nutrition (Per 1 oz): Calories 150, Fat 10 g (Saturated Fat: 1.5 g), Sodium 200 mg, Carbs 15 g (Sugar: 1 g), Protein 2 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy4.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Buggles Original Flavored</h3>
+                        <p class="snack-text">Nutrition (Per 1-1/3 cup serving): Calories 150, Fat 8 g (Saturated Fat: 6 g), Sodium 320 mg, Carbs 18 g (Sugar: 2 g), Protein 1 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy5.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Mac’s Salt & Vinegar Pork Skins</h3>
+                        <p class="snack-text">Nutrition (Per 1/2-ounce serving):, Calories 80, Fat 5 g (Saturated Fat: 2 g), Sodium 400 mg, Carbs 0 g (Fiber: 0 g,), Protein 7 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/unhealthy6.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Snyder’s Cheddar Pretzel Pieces</h3>
+                        <p class="snack-text">Nutrition (Per 1/3 cup):, Calories 140, Fat 8 g (Saturated Fat: 3.5 g), Sodium 290 mg, Carbs 17 g (Fiber: 1 g, Sugar: 0 g), Protein 2 g.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <img src="images/healthy snacks.png" alt="" id="healthy" class="section-img rounded-5 w-100 mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy1.png" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Muffins with cream cheese</h3>
+                        <p class="snack-text">All purpose flour, sugar, baking powder, salt, eggs, milk, melted buttur, cream cheese, vanella essence.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy2.png" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Yoghurt with mandarin segments</h3>
+                        <p class="snack-text">Plain yoghurt, Mandarin orange segments (fresh or canned), honey or sugar, vanella essence, mint leaves.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy3.png" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Sliced fruits with yoghurt or milk</h3>
+                        <p class="snack-text">Mixed fresh fruits (apple, banana, mango, grapes, strawberry, etc.), cold milk, honey, seeds or nuts, vanella essence.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy4.png" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Cheesy oatcakes with tomatoes    </h3>
+                        <p class="snack-text">Oats (rolled or quick oats), wheat flour, milk eggs, salt, tomatoes, butter, baking powder, cheese.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy5.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Low-fat hummus with veggie fingers</h3>
+                        <p class="snack-text">Boiled chickpeas, tahini, Olive oil, lemon juice, garlic, salt, cold water, carrot sticks, cuccumber sticks, bell pepper sticks.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/healthy6.jpg" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Rice cakes with low-fat cream cheese</h3>
+                        <p class="snack-text">Plain rice cakes, low fat cream cheese, salt, black pepper, cucumbers slices or tomatoes slices, fresh herbs.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <img src="./images/smoothies.png" alt="" id="smoothies" class="section-img rounded-5 w-100 mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie1.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Tropical Oatmeal Smoothie</h3>
+                        <p class="snack-text">Rolled oats, banana, peeled, plain unsweetend coconut milk, small lemon, vanella essence, mango or pinapple cubes.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie2.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Cherry-Almond Smoothie</h3>
+                        <p class="snack-text">Banana sliced, frozen pitted cherries, sweetend almond milk, low fat yoghurt, honey or sugar.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie3.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Peanut Butter Smoothie Bowl</h3>
+                        <p class="snack-text">Unsweetend almond milk, fat free plain greek yoghurt, seeds peanut butter, frozen banana, vanella essence, ice.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-3 mb-4">
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie4.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Ultra-Creamy Avocado Smoothie</h3>
+                        <p class="snack-text">Milk, rip huss avacados, pitted, sugar or honey, sweetend condensed milk plus more to taste, crushed ice.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie5.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Mixed Berries and Banana Smoothie</h3>
+                        <p class="snack-text">Frozen mixed berries, frozen rip banana, low fat vanella Flavored yoghurt, orange juice, honey.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 snack-card">
+                <div class="card rounded-4 overflow-hidden">
+                    <img src="./images/smoothie6.webp" class="img-fluid" alt="snack">
+                    <div class="card-body">
+                        <h3 class="snack-name">Strawberry-Green Tea Smoothie</h3>
+                        <p class="snack-text">Green tea bag, hot water, fresh strawberries, halved, lowfat milk, lime juice, honey, fresh mint leaves.</p>
+                        <strong class="snack-price fs-4">From R.s: 350</strong> <br><br>
+                        <button type="submit" id="add-cart" class="btn btn-success w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="popup position-fixed bg-light top-0 end-0 p-2">
+    <button id="cartclose" class="btn fs-4">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+    <h1 class="cart-title text-center">Your Cart</h1>
+    <hr>
+    <div id="cart-items"></div>
+    <div class="d-flex justify-content-between mt-3">
+        <button id="clearcart" class="btn btn-danger w-100">Clear Cart</button>
+    </div>
+    </div>
+   <footer>
+    <div class="footer bg-dark text-light">
+        <h2 class="footer-heading">Thanks for visiting!</h2>
+        <div class="icones">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-square-twitter"></i>
+        </div>
+    </div>
+   </footer>
+</body>
+<script src="./script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
